@@ -2,9 +2,9 @@
 
 **Institution:** School of Artificial Intelligence, MIT-ADT University (Rajbaug, Loni-Kalbhor, Pune)
 
-**Name:** Piyush Patil
+**Name:** ATHARVA PANDHARE
 
-**Roll No.:** 71
+**Roll No.:** 42
 
 This repository contains the source code, circuit connections, and expected outputs for the Arduino and ESP32 laboratory experiments.
 
